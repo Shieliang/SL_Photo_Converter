@@ -5,7 +5,6 @@
 [![AWS](https://img.shields.io/badge/AWS-Serverless-FF9900?logo=amazonaws&style=flat-square)](#)
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&style=flat-square)](#)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](#)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Click_Here-success?style=for-the-badge)](https://dm8g57umos2n0.cloudfront.net)
 
 ## 📖 Project Overview
 SL Photo Converter is a lightweight web application that allows users to easily convert image formats (e.g., JPG, PNG, WebP) directly in their browsers. 
