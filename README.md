@@ -11,8 +11,6 @@ SL Photo Converter is a lightweight web application that allows users to easily 
 
 I built this project as a hands-on way to practice and understand AWS cloud services. Instead of using a traditional server that runs 24/7, this project uses an **AWS Serverless Architecture**. This means the system only runs when someone is actually converting a photo, making it highly cost-effective and a great way to learn cloud-native development.
 
-🔗 **Live Demo:** https://dm8g57umos2n0.cloudfront.net
-
 ## 🏗️ System Architecture
 
 ![SL Photo Converter Architecture](assets/architecture.png)
